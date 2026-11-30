@@ -1,1 +1,53 @@
+/* Crie um objeto vazio chamado:
 
+JavaScript
+aluno
+
+Depois adicione:
+
+nome
+idade
+curso
+
+Exiba o objeto completo.*/
+
+const aluno =
+{
+  matricula: "ID15" //de novo havia coloado =
+};
+
+//fora do objeto usamos =
+aluno.nome= "Luisa";
+aluno.idade= 22;
+aluno.curso= "Engenharia de Software";
+
+console.log(aluno)
+//------------------------------------------------------------------------------------------------------------------
+/*Exercício 2
+
+Crie um objeto:
+
+JavaScript
+empresa
+
+com:
+
+nome
+cidade
+
+Depois adicione:
+
+quantidadeFuncionarios
+
+Exiba o objeto completo.*/
+
+
+const empresa =
+{
+  nome: "Luma",
+  cidade: "Ouro Branco"
+};
+
+empresta.quantidadeFuncionarios = 10;
+
+console.log(empresa);
