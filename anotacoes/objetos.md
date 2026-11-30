@@ -70,3 +70,22 @@ pessoa.idade = 22;
 
 então, o objeto agora possui NOME ("Luisa") e IDADE (22)
 ------------------------------------------------------------------------------------------------
+
+OBJETOS DENTRO DE OBJETOS:
+
+Em sistemas reais, temos uma "árvore"
+
+ex.:
+const aluno =
+{
+  nome: "Luisa",
+
+  endereco:
+  {
+     cidade: "Ouro Branco",
+     estado: "MG"
+  }
+};
+
+para acessar, fazemos "aluno.endereco.cidade"
+//pega o endereço do aluno e depois a cidade
