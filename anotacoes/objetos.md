@@ -50,3 +50,11 @@ const aula = {
   concluida: true
 };
 ------------------------------------------------------------------------------------------------
+erros que mais tive fazendo exercícios:
+
+confundir = com :
+
+para definir a propriedade do objeto, SEMPRE :
+= é para criar variável
+------------------------------------------------------------------------------------------------
+
