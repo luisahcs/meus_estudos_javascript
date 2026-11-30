@@ -57,4 +57,16 @@ confundir = com :
 para definir a propriedade do objeto, SEMPRE :
 = é para criar variável
 ------------------------------------------------------------------------------------------------
+ADICIONAR OBJETO:
 
+Posso criar um objeto e depois decidir que tem uma nova propriedade, exemplo
+
+const pessoa =
+{
+  nome: "Luisa"
+};
+pessoa.idade = 22;
+
+
+então, o objeto agora possui NOME ("Luisa") e IDADE (22)
+------------------------------------------------------------------------------------------------
