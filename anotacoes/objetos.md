@@ -1,4 +1,4 @@
-o básico da programação diz:
+o básico da programação diz: 
 
 let nome = "Luisa";
 let idade = 30;
